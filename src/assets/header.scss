@@ -1,0 +1,20 @@
+.options-header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1111;
+  .options-header-container {
+    padding: 15px 18px;
+    border-bottom: 1px solid #e4e9ee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    .logo {
+      display: flex;
+      gap: 8px;
+      font-family: Inter-SemiBold;
+      font-size: 18px;
+    }
+  }
+}

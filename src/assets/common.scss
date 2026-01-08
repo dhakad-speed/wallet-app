@@ -1,0 +1,172 @@
+@mixin commonContainer() {
+  margin-top: 61px;
+  background: #f7fafc;
+}
+
+@mixin socialButton {
+  text-transform: none !important;
+  width: 100%;
+  color: #0a193e !important;
+  font-family: Inter-SemiBold !important;
+  padding: 8px 10px !important;
+  line-height: 1 !important;
+  height: 66px;
+  border: 1px solid rgba(0, 0, 0, 0) !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+    0 0 0 1px rgba(11, 37, 75, 0.08) !important;
+  .MuiButton-icon {
+    margin-right: 4px;
+    margin-left: -2px;
+  }
+  .button-text {
+    font-size: 18px;
+    margin: 10px 5px;
+  }
+}
+@mixin commonIconTextButton() {
+  display: flex !important;
+  justify-content: start !important;
+  gap: 4px !important;
+  align-items: center !important;
+  margin-bottom: 8px !important;
+  text-transform: none !important;
+  padding: 0 !important;
+  color: #848b9e !important;
+  .MuiSvgIcon-root {
+    font-size: 24px !important;
+  }
+  .button-text {
+    color: #2a67ff;
+    font-size: 14px;
+    font-family: Inter-SemiBold;
+  }
+}
+
+@mixin commonLoaderStyles() {
+  z-index: 1201;
+  .MuiPaper-root {
+    width: 200px !important;
+    height: 150px !important;
+    border-radius: 5px !important;
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+      0 0 0 1px rgba(11, 37, 75, 0.08) !important;
+    .MuiCardMedia-root {
+      width: 84px !important;
+      height: 84px !important;
+      margin: 0 25px 10px !important;
+    }
+    .MuiCardContent-root {
+      padding: 0 !important;
+      .grey-text {
+        color: #848b9e !important;
+      }
+    }
+  }
+}
+@mixin commonLabelStyle() {
+  margin-bottom: 14px !important;
+  font-family: Inter-Medium !important;
+  font-size: 14px !important;
+  font-weight: normal !important;
+  font-stretch: normal !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+  letter-spacing: normal !important;
+  color: #848b9e !important;
+  overflow: visible !important;
+}
+@mixin commonInputStyle() {
+  border: 1px solid rgba(0, 0, 0, 0);
+  width: 100%;
+  .Mui-disabled {
+    background-color: #f4f6f7 !important;
+  }
+  input {
+    border-radius: 4px;
+    position: relative;
+    background-color: #fff;
+    font-size: 16px;
+    font-family: Inter-Medium;
+    padding: 15px 12px;
+    color: #0a193e;
+    -webkit-box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+      0 0 0 1px rgba(11, 37, 75, 0.08);
+    box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+      0 0 0 1px rgba(11, 37, 75, 0.08) !important;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:hover {
+    -webkit-text-fill-color: #0a193e;
+    -webkit-box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+      0 0 0 1px rgba(11, 37, 75, 0.08) !important;
+    box-shadow: 0 4px 4px -2px rgba(11, 37, 75, 0.12),
+      0 0 0 1px rgba(11, 37, 75, 0.08) !important;
+    background-color: #fff !important;
+  }
+}
+@mixin walletWrapper() {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px;
+}
+@mixin walletContainer() {
+  width: 600px;
+  border-radius: 2px;
+  padding: 40px 30px;
+  background: #fff;
+}
+@mixin fontBold() {
+  font-family: Inter-Bold !important;
+}
+@mixin fontRegular() {
+  font-family: Inter-Regular !important;
+}
+@mixin fontSemiBold() {
+  font-family: Inter-SemiBold !important;
+}
+@mixin fontExtraBold() {
+  font-family: Inter-ExtraBold !important;
+}
+@mixin greyText() {
+  color: #848b9e;
+}
+@mixin commonButton() {
+  padding: 12px 22px !important;
+  font-size: 1rem !important;
+  @include fontSemiBold();
+  @include commonMuiButton();
+}
+@mixin commonBlueButton() {
+  background-color: #2a67ff !important;
+  color: white !important;
+  padding: 12px 22px !important;
+  font-size: 1rem !important;
+  @include fontSemiBold();
+  @include commonMuiButton();
+}
+@mixin commonMuiButton() {
+  text-transform: none !important;
+}
+@mixin authDivider() {
+  border-width: 0px 0px thin !important;
+  border-style: solid !important;
+  border-color: rgba(0, 0, 0, 0.12) !important;
+  margin: 40px -50px 24px !important;
+}
+@mixin mt16() {
+  margin-top: 16px;
+}
+@mixin mt24() {
+  margin-top: 24px;
+}
+@mixin w100 {
+  width: 100%;
+}

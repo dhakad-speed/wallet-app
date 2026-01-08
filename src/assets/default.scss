@@ -1,0 +1,171 @@
+@use "./common.scss" as *;
+
+$whiteSmoke: #f5f5f5;
+$greyText: #848b9e;
+$primaryBlue: #2a67ff;
+$primaryBlueHover: #2758d4;
+$lightCyanBlue: #e4e9ee;
+$topicalBlue: #cbdafa;
+$paleRed: #e74c3c;
+$brinkPink: #f3a69e;
+$lightRed: #ffe8e6;
+$paleGray: #f7fafc;
+$darkIndigo: #0a193e;
+$white: #fff;
+$lightGrey: #d8dce1;
+$sunFlowerYellow: #f9df00;
+$lightSunFlowerYellow: #fef9cc;
+$lightYellow: #f5f3e3;
+$goldenRod: #f1c40f;
+$greenishTeal: #2ecc71;
+$backgroundHover: #f1f4f6;
+$lightBlue: #1976d214;
+$aliceBlue: #f0f7ff;
+$black: #000000;
+$darkBlue: #041f61;
+$cardBorder: #f6f3f3;
+$outlineBlue: #bfd1ff;
+$cardDarkBg: #f0f5fa;
+$error: #fd371e;
+$errorBg: #fff6f5;
+$errorBorder: #ffe4e1;
+$BTCCardBg: #fef6eb;
+$BTCCardBorder: #fde9ce;
+$USDTCardBg: #f1f8f6;
+$USDTCardBorder: #d5ebe5;
+$USDCCardBg: #eef5fc;
+$USDCCardBorder: #d4e5f7;
+$USDCBtn: #2775ca;
+$USDCBtnHover: #1f65b0;
+$BTCBtn: #f7931a;
+$USDTBtn: #53ae94;
+$USDTBtnHover: #47947e;
+$primaryOrang: #f7931a;
+$BTCCardHover: #f18e16;
+$font8: 8px;
+$font9: 9px;
+$font10: 10px;
+$font11: 11px;
+$font12: 12px;
+$font13: 13px;
+$font14: 14px;
+$font15: 15px;
+$font16: 16px;
+$font18: 18px;
+$font20: 20px;
+$font22: 22px;
+$font24: 24px;
+$font28: 28px;
+$font30: 30px;
+$font32: 32px;
+$font34: 34px;
+$font36: 36px;
+$font56: 56px;
+$font44: 44px;
+$font45: 45px;
+$font58: 58px;
+
+$fontRegular: Inter-Regular;
+$fontBold: Inter-Bold;
+$fontSemiBold: Inter-SemiBold;
+$fontMedium: Inter-Medium;
+$fontLight: Inter-Light;
+
+@font-face {
+  font-family: Inter-Regular;
+  src: url(./fonts/Inter-Regular.woff2) format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter-SemiBold;
+  src: url(./fonts/Inter-SemiBold.woff2) format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter-Light;
+  src: url(./fonts/Inter-Light.woff2) format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter-Medium;
+  src: url(./fonts/Inter-Medium.woff2) format("woff");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Inter-Bold;
+  src: url(./fonts/Inter-Bold.woff2) format("woff");
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: $fontRegular;
+  background-color: $paleGray;
+  color: $darkIndigo;
+  margin: 0;
+
+  min-height: 100vh;
+}
+
+.options-container {
+  @include commonContainer();
+}
+.button-with-icon {
+  @include socialButton();
+}
+.common-button {
+  @include commonButton();
+}
+.loading {
+  @include commonLoaderStyles();
+}
+.common-icon-text {
+  @include commonIconTextButton();
+}
+.input-label {
+  @include commonLabelStyle();
+}
+.common-input {
+  @include commonInputStyle();
+}
+.font-bold {
+  @include fontBold();
+}
+.font-regular {
+  @include fontRegular();
+}
+.font-semiBold {
+  @include fontSemiBold();
+}
+
+.grey-text {
+  @include greyText();
+  letter-spacing: normal !important;
+}
+.login-divider {
+  @include authDivider();
+}
+.input-element {
+  @include w100();
+}
+.mt-24 {
+  @include mt24();
+}
+.mt-16 {
+  @include mt16();
+}
+.MuiButton-contained:disabled {
+  background-color: #848b9e;
+  color: #fff;
+}
+.mr-10 {
+  margin-right: 10px;
+}

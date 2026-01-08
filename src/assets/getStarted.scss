@@ -1,0 +1,12 @@
+@use "./common.scss" as *;
+.options-container {
+  .wallet-wrapper {
+    @include walletWrapper;
+    .logo-with-name {
+      margin-bottom: 40px;
+    }
+    .wallet-container {
+      @include walletContainer;
+    }
+  }
+}
